@@ -1,11 +1,11 @@
 # Dolomite Grand Prix
 
-Race down a steep mountain in the Dolomites, against the computer or against friends on the same Wi-Fi.
+Race down five steep courses in the Dolomites, against the computer or against friends on the same Wi-Fi.
 
 ![Racing](race.jpg)
 
 ## Download
-1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 212 MB).
+1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 384 MB).
 2. Double-click the zip in Downloads, then drag **DolomiteGP** to Applications.
 3. Open it. macOS will probably say it cannot check the game, because it is not registered with Apple. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. This is needed once.
 
@@ -27,6 +27,9 @@ Both Macs must be on the same Wi-Fi and have the same version of the game.
 | J | Jump |
 | Shift | Tightest turn |
 | Space | Flex over bumps |
+| In the air: E with Left / Right | Spin |
+| In the air: E with Up / Down | Front flip / backflip |
+| In the air: Q, X or Z | Grab |
 | Esc | Pause |
 
 ![Menu](menu.jpg)
