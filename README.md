@@ -5,7 +5,7 @@ Race down five steep courses in the Dolomites, against the computer or against f
 ![Racing](race.jpg)
 
 ## Download
-1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 384 MB).
+1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 411 MB).
 2. Double-click the zip in Downloads, then drag **DolomiteGP** to Applications.
 3. Open it. macOS will probably say it cannot check the game, because it is not registered with Apple. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. This is needed once.
 
