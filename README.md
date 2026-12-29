@@ -26,10 +26,11 @@ Both Macs must be on the same Wi-Fi and have the same version of the game.
 | Down | Brake |
 | J | Jump |
 | Shift | Tightest turn |
-| Space | Flex over bumps |
-| In the air: E with Left / Right | Spin |
-| In the air: E with Up / Down | Front flip / backflip |
-| In the air: Q, X or Z | Grab |
+| Space, again and again | Push with your poles at the start and after a fall, and get up |
+| Space at speed | Flex over bumps |
+| On big jumps: Left / Right | Spin, one press is one full turn |
+| On big jumps: Up / Down | Front flip / backflip |
+| On big jumps: Q, X or Z | Grab |
 | Esc | Pause |
 
 ![Menu](menu.jpg)
