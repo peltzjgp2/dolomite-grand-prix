@@ -5,7 +5,7 @@ Race down five steep courses in the Dolomites, against the computer or against f
 ![Racing](race.jpg)
 
 ## Download
-1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 422 MB).
+1. Open **[Releases](../../releases/latest)** and click **DolomiteGP-mac.zip** (about 425 MB).
 2. Double-click the zip in Downloads, then drag **DolomiteGP** to Applications.
 3. Open it. macOS will probably say it cannot check the game, because it is not registered with Apple. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. This is needed once.
 
@@ -26,11 +26,17 @@ Both Macs must be on the same Wi-Fi and have the same version of the game.
 | Down | Brake |
 | Shift | Tightest turn |
 | Space, again and again | Push with your poles at the start, and get up after a fall |
-| Space at speed, or J | Jump, hold for a higher one |
-| On big jumps: Left / Right | Spin, one tap for each turn |
-| On big jumps: Up / Down | Front flip / backflip, one tap for each |
-| On big jumps: Space | Land, when the ring turns gold |
+| Space at the edge of a drop | Jump. Right at the edge carries you furthest |
+| On big jumps: hold Left / Right | Spin, let go to stop |
+| On big jumps: hold Up / Down | Front flip / backflip, let go to stop |
+| On big jumps: hold Space | Grab your skis |
+| On boxes and rails: hold Left / Right | Slide sideways, let go on the gold end |
 | Esc | Pause |
+
+Land tricks with your skis pointing straight: the mark on the ring should be in the gold. The **Trick guide** in the menu shows it, and in the terrain park **Show me how** on the pause page rides a feature for you.
+
+## Controller
+A PS5 or similar controller works too. Connect it to the Mac, then choose it in the game under **Options > Play with**.
 
 ![Menu](menu.jpg)
 
