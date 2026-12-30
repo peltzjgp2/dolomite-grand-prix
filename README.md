@@ -9,6 +9,8 @@ Race down five steep courses in the Dolomites, against the computer or against f
 2. Double-click the zip in Downloads, then drag **DolomiteGP** to Applications.
 3. Open it. macOS will probably say it cannot check the game, because it is not registered with Apple. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. This is needed once.
 
+From version 1.6 on, the game tells you on its home screen when there is a new version, and **Update the game** installs it for you.
+
 You need a Mac with an Apple chip (M1 or newer) and macOS 12 or later.
 
 ## Race a friend
